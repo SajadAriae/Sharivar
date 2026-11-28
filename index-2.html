@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>همسرم، تولدت مبارک 🎂</title>
+<meta property="og:title" content="همسرم، تولدت مبارک 🎂">
+<meta property="og:description" content="یک کارت تبریک ویژه برای تو">
+<meta property="og:image" content="photos/p1.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3eaf0;--card:#fff;--ink:#202124;--mut:#4d5156;--red:#e53935;--blue:#1a73e8;--hol:#d3ebfd;--pink:#d9507a}
+@media (prefers-color-scheme:dark){:root{--bg:#2a1a24}}
+*{box-sizing:border-box;margin:0}
+body{font-family:Vazirmatn,Tahoma,sans-serif;background:var(--bg);color:var(--ink);display:flex;justify-content:center;padding:18px 12px 40px;line-height:1.9}
+.page{width:100%;max-width:520px;background:var(--card);border-radius:20px;padding:20px 18px 18px;position:relative;overflow:hidden;box-shadow:0 8px 30px rgba(120,40,80,.18)}
+.petals{position:absolute;pointer-events:none;font-size:30px;opacity:.9}
+.p1{top:4px;right:8px}.p2{bottom:4px;left:8px}
+.logo{direction:ltr;text-align:center;font:500 54px/1 'Product Sans',Arial,sans-serif;letter-spacing:-2px;margin:6px 0 14px}
+.logo span:nth-child(1),.logo span:nth-child(4){color:#4285f4}.logo span:nth-child(2),.logo span:nth-child(6){color:#ea4335}.logo span:nth-child(3){color:#fbbc05}.logo span:nth-child(5){color:#34a853}
+.search{display:flex;align-items:center;gap:10px;border:1px solid #dfe1e5;border-radius:30px;padding:9px 16px;box-shadow:0 1px 6px rgba(32,33,36,.15)}
+.search .q{flex:1;font-weight:800;font-size:17px;overflow:hidden;white-space:nowrap;border-left:2px solid transparent}
+.q.typing{border-left-color:var(--blue)}
+.search svg{width:22px;height:22px;flex:none}
+.tabs{display:flex;gap:18px;margin:12px 6px 0;font-size:14px;color:var(--mut);border-bottom:1px solid #e8eaed}
+.tabs span{padding:6px 2px}.tabs .on{color:var(--blue);border-bottom:3px solid var(--blue);font-weight:600}
+.row{margin-top:16px}
+.knowl{display:flex;gap:12px}
+.photo{position:relative;flex:0 0 50%;border-radius:16px;overflow:hidden;aspect-ratio:1/1.05;background:#eee}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.badge{position:absolute;top:8px;right:8px;background:var(--red);color:#fff;font-size:11px;padding:1px 9px;border-radius:4px;z-index:2}
+.info h1{font-size:28px;font-weight:800;line-height:1.3;margin-bottom:4px}
+.info h2{font-size:15px;font-weight:800;line-height:1.5;margin-bottom:8px}
+.info p{font-size:12.5px;color:var(--mut);line-height:2}
+.side{display:flex;justify-content:center;margin-top:22px}
+.calbox{width:100%;border:1px solid #dadce0;border-radius:10px;overflow:hidden;font-size:10px}
+.calbox .h{background:var(--red);color:#fff;text-align:center;font-weight:600;padding:2px;font-size:12px}
+.mini{display:grid;grid-template-columns:repeat(7,1fr);padding:4px;gap:1px;text-align:center;font-size:9px;color:#555}
+.mini b{font-weight:600;color:#888}
+.mini .d.on{background:var(--red);color:#fff;border-radius:50%;font-weight:800}
+.sign{width:190px;height:190px;border-radius:50%;border:2px solid #e3b8c4;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:radial-gradient(circle at 50% 35%,#fff 40%,#fdf1f4);box-shadow:0 0 0 6px #fff,0 0 0 7px #f0d4dc;padding-top:6px}
+.sign img{width:98px;height:auto;display:block;filter:drop-shadow(0 3px 5px rgba(150,100,0,.35))}
+.sign span{font-weight:800;color:#c2475f;font-size:16px;line-height:1.5;text-align:center}
+
+.mid{margin-top:14px}
+.qr{border:1px solid #e3e3e8;border-radius:14px;padding:8px;background:#f7f7fa;display:flex;align-items:center;justify-content:center}
+.qr canvas,.qr img{width:100%!important;height:auto!important;display:block}
+.player{border:1px solid #e3e3e8;border-radius:14px;padding:10px 14px;background:#f7f7fa;direction:ltr}
+.wave{display:flex;align-items:center;gap:2px;height:26px}
+.wave i{flex:1;background:#555;border-radius:2px;min-height:3px}
+.bar{height:3px;background:#cfcfd4;border-radius:2px;margin:6px 0 8px;position:relative}
+.bar u{position:absolute;left:0;top:0;bottom:0;width:0;background:#555;border-radius:2px}
+.ctrl{display:flex;justify-content:space-between;align-items:center;padding:0 6px}
+.tm{font-size:11px;color:#777;min-width:32px;text-align:center}
+.bar{cursor:pointer;height:5px}
+.ctrl button{border:0;background:none;font-size:18px;color:#444;cursor:pointer}
+.ctrl .play{width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;font-size:16px;box-shadow:0 2px 8px rgba(229,57,53,.5)}
+.more{display:flex;align-items:center;gap:8px;margin:18px 0 8px;font-weight:600;font-size:14px;border-top:1px solid #eee;padding-top:10px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.grid img{width:100%;aspect-ratio:1/1.35;object-fit:cover;border-radius:12px;display:block;cursor:pointer}
+.msg{margin-top:20px;background:#162238;color:#fff;border-radius:16px;padding:22px 20px 24px;text-align:center}
+.msg .qm{font:700 70px/0.6 Georgia,serif;color:#c85b78;height:34px}
+.msg p{font-size:17px;line-height:2.2}
+.msg p b{color:#9cc4ff;background:#233450;border-radius:6px;padding:0 5px}
+.msg .sig{margin-top:8px;font-weight:800;font-size:19px;color:#ffd6e0}
+.calfull{margin-top:20px}
+.hint{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#162238;color:#fff;font-size:13px;padding:8px 16px;border-radius:20px;z-index:7;box-shadow:0 4px 14px rgba(0,0,0,.3);transition:opacity .5s}
+.calfull h3{font-size:15px;margin-bottom:8px}
+.cg{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.cg .w{text-align:center;font-size:11px;font-weight:600;color:#555}.cg .w:nth-child(7){color:#1a73e8}
+.c{position:relative;background:#f7f7f7;border-radius:10px;padding:3px 3px 2px;text-align:center;min-height:52px;display:flex;flex-direction:column;justify-content:center}
+.c.e{background:none}
+.c b{font-size:19px;color:#4d6642;font-weight:600;line-height:1.3}
+.c small{display:flex;justify-content:space-between;font-size:9px;color:#6a7a8a;padding:0 3px;direction:rtl}
+.c small span:last-child{direction:ltr}
+.c.hol{background:var(--hol)}.c.hol b{color:#15508a}
+.c.bday{background:#fff0f3;z-index:1}
+.c.bday b{color:#c2185b;font-weight:800}
+.ring{position:absolute;inset:-5px -4px;width:calc(100% + 8px);height:calc(100% + 10px);fill:none;stroke:#e63946;stroke-width:2.6;stroke-linecap:round;overflow:visible}
+.ring path{stroke-dasharray:400;stroke-dashoffset:400;animation:draw 1.6s .8s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.cake{position:absolute;top:-14px;left:-6px;font-size:16px;transform:rotate(-15deg)}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:9;padding:16px}
+.lb.on{display:flex}.lb img{max-width:100%;max-height:100%;border-radius:12px}
+.fx{position:fixed;inset:0;pointer-events:none;z-index:8}
+@media (max-width:420px){.row{grid-template-columns:1fr}.logo{font-size:46px}.c b{font-size:16px}}
+@media (prefers-reduced-motion:reduce){.ring path{animation:none;stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<main class="page">
+  <span class="petals p1">🌸</span><span class="petals p2">🌸</span>
+  <div class="logo" aria-label="Google"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></div>
+  <div class="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#4285f4" stroke-width="2.2"><rect x="3" y="7" width="18" height="13" rx="3"/><circle cx="12" cy="13.5" r="3.4"/></svg>
+    <svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3" fill="#4285f4"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" stroke="#34a853" stroke-width="2" fill="none"/></svg>
+    <div class="q" id="q"></div>
+    <svg viewBox="0 0 24 24" fill="none" stroke="#5f6368" stroke-width="2.2"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>
+  </div>
+  <div class="tabs"><span class="on">همه</span><span>تصاویر</span><span>ویدئوها</span><span>اخبار</span><span>کتاب‌ها</span><span>بیشتر ▾</span></div>
+
+  <div class="row">
+    <div class="knowl">
+      <div class="photo"><img src="photos/p1.jpg" alt="ما دو نفر"></div>
+      <div class="info">
+        <h1>همسرم</h1>
+        <h2>بهترین همسر دنیا از نظر من</h2>
+        <p>همسرم، کسی که همیشه کنارمه، توی سخت‌ترین روزها هم دستمو ول نمی‌کنه و با عشق بی‌پایانش زندگی رو قشنگ‌تر می‌کنه.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="calfull">
+    <h3>🗓️ آذر؛ روز ۲۴ ام روز توست</h3>
+    <div class="cg">
+      <div class="w">شنبه</div><div class="w">یکشنبه</div><div class="w">دوشنبه</div><div class="w">سه‌شنبه</div><div class="w">چهارشنبه</div><div class="w">پنجشنبه</div><div class="w">جمعه</div>
+      <div class="c e"></div><div class="c e"></div><div class="c e"></div><div class="c"><b>۱</b><small><span>۱۲</span><span>22</span></small></div><div class="c hol"><b>۲</b><small><span>۱۳</span><span>23</span></small></div><div class="c"><b>۳</b><small><span>۱۴</span><span>24</span></small></div><div class="c hol"><b>۴</b><small><span>۱۵</span><span>25</span></small></div><div class="c"><b>۵</b><small><span>۱۶</span><span>26</span></small></div><div class="c"><b>۶</b><small><span>۱۷</span><span>27</span></small></div><div class="c"><b>۷</b><small><span>۱۸</span><span>28</span></small></div><div class="c"><b>۸</b><small><span>۱۹</span><span>29</span></small></div><div class="c"><b>۹</b><small><span>۲۰</span><span>30</span></small></div><div class="c"><b>۱۰</b><small><span>۲۱</span><span>31</span></small></div><div class="c hol"><b>۱۱</b><small><span>۲۲</span><span>1</span></small></div><div class="c"><b>۱۲</b><small><span>۲۳</span><span>2</span></small></div><div class="c"><b>۱۳</b><small><span>۲۴</span><span>3</span></small></div><div class="c"><b>۱۴</b><small><span>۲۵</span><span>4</span></small></div><div class="c"><b>۱۵</b><small><span>۲۶</span><span>5</span></small></div><div class="c hol"><b>۱۶</b><small><span>۲۷</span><span>6</span></small></div><div class="c"><b>۱۷</b><small><span>۲۸</span><span>7</span></small></div><div class="c hol"><b>۱۸</b><small><span>۲۹</span><span>8</span></small></div><div class="c"><b>۱۹</b><small><span>۳۰</span><span>9</span></small></div><div class="c"><b>۲۰</b><small><span>۱</span><span>10</span></small></div><div class="c"><b>۲۱</b><small><span>۲</span><span>11</span></small></div><div class="c"><b>۲۲</b><small><span>۳</span><span>12</span></small></div><div class="c"><b>۲۳</b><small><span>۴</span><span>13</span></small></div><div class="c bday"><svg class="ring" viewBox="0 0 100 70" preserveAspectRatio="none"><path d="M50 4C80 2 98 18 96 36 94 54 70 68 42 66 14 64 2 48 6 30 10 12 34 5 60 6"/></svg><span class="cake">🎂</span><b>۲۴</b><small><span>۵</span><span>14</span></small></div><div class="c hol"><b>۲۵</b><small><span>۶</span><span>15</span></small></div><div class="c"><b>۲۶</b><small><span>۷</span><span>16</span></small></div><div class="c"><b>۲۷</b><small><span>۸</span><span>17</span></small></div><div class="c"><b>۲۸</b><small><span>۹</span><span>18</span></small></div><div class="c"><b>۲۹</b><small><span>۱۰</span><span>19</span></small></div><div class="c"><b>۳۰</b><small><span>۱۱</span><span>20</span></small></div>
+    </div>
+  </section>
+
+  <div class="side"><div class="sign">
+      <img src="photos/p2.png" alt="">
+      <span>زهرا جانم<br>تولدت مبارک</span>
+    </div></div>
+
+  <div class="mid">
+    <div class="player">
+      <div class="wave" id="wave"></div>
+      <div class="bar" id="bar"><u id="prog"></u></div>
+      <div class="ctrl"><span class="tm" id="tcur">0:00</span><button id="rew" aria-label="از اول">⏮</button><button class="play" id="play" aria-label="پخش آهنگ">▶</button><button id="loop" aria-label="تکرار">↻</button><span class="tm" id="tdur">0:00</span></div>
+    </div>
+  </div>
+
+  <div class="more">🖼️ تصاویر بیشتر</div>
+  <div class="grid">
+    <img src="photos/p3.jpg" alt="">
+    <img src="photos/p4.jpg" alt="">
+    <img src="photos/p5.jpg" alt="">
+    <img src="photos/p6.jpg" alt="">
+  </div>
+
+  <section class="msg">
+    <div class="qm">“</div>
+    <p>وقتی دو <b>قلب</b> برای یک‌دیگر بتپد،<br>هیچ فاصله‌ای دور نیست،<br>هیچ زمانی زیاد نیست<br>و هیچ عشق دیگری<br>نمی‌تواند آن دو را از هم دور کند.<br>محکم‌ترین برهان عشق، اعتماد است..</p>
+    <div class="sig">”همسر عزیزم تولدت مبارک“</div>
+  </section>
+
+  
+</main>
+<div class="lb" id="lb"><img alt=""></div>
+<canvas class="fx" id="fx"></canvas>
+
+<script>
+const SRC="music.mp3";
+let audio=new Audio();audio.loop=true;audio.preload='auto';
+// تبدیل به blob برای سازگاری بیشتر با مرورگرهای داخل اپ‌ها
+try{if(!SRC.startsWith("data:"))throw 0;const bs=atob(SRC.split(',')[1]),u=new Uint8Array(bs.length);for(let k=0;k<bs.length;k++)u[k]=bs.charCodeAt(k);audio.src=URL.createObjectURL(new Blob([u],{type:'audio/mpeg'}))}catch(e){audio.src=SRC}
+
+// تایپ عبارت جستجو
+const qEl=document.getElementById('q'),txt='بهترین همسر دنیا';let i=0;qEl.classList.add('typing');
+const t=setInterval(()=>{qEl.textContent=txt.slice(0,++i);if(i>=txt.length){clearInterval(t);setTimeout(()=>qEl.classList.remove('typing'),600)}},90);
+
+// موج صوتی
+const wv=document.getElementById('wave');
+for(let k=0;k<44;k++){const e=document.createElement('i');e.style.height=(15+Math.abs(Math.sin(k*1.7)*Math.cos(k*.5))*85)+'%';wv.appendChild(e)}
+
+// پخش
+const btn=document.getElementById('play'),prog=document.getElementById('prog'),bar=document.getElementById('bar'),tc=document.getElementById('tcur'),td=document.getElementById('tdur'),bars=[...wv.children],lp=document.getElementById('loop');
+const fm=s=>isFinite(s)&&s>=0?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'0:00';
+const ok=()=>isFinite(audio.duration)&&audio.duration>0;
+audio.addEventListener('loadedmetadata',()=>td.textContent=fm(audio.duration));
+audio.addEventListener('timeupdate',()=>{const r=ok()?audio.currentTime/audio.duration:0;prog.style.width=r*100+'%';tc.textContent=fm(audio.currentTime);bars.forEach((e,i)=>e.style.background=i/bars.length<r?'#e53935':'#555')});
+const sync=()=>btn.textContent=audio.paused?'▶':'⏸';
+audio.addEventListener('play',sync);audio.addEventListener('pause',sync);
+const hint=document.createElement('div');hint.className='hint';hint.textContent='🎵 برای پخش آهنگ یک بار روی صفحه بزن';
+let started=false;
+function start(){if(started)return;started=true;audio.play().then(()=>{hint.style.opacity=0;setTimeout(()=>hint.remove(),600)}).catch(()=>{started=false})}
+// تلاش برای پخش خودکار؛ اگر مرورگر اجازه نداد، با اولین لمس شروع می‌شود
+audio.play().then(()=>{started=true}).catch(()=>{document.body.appendChild(hint)});
+['pointerdown','touchstart','keydown','scroll'].forEach(ev=>addEventListener(ev,()=>{if(audio.paused&&!userPaused)start()},{once:false,passive:true}));
+let userPaused=false;
+btn.onclick=e=>{e.stopPropagation();if(audio.paused){userPaused=false;audio.play().then(confetti).catch(()=>{})}else{userPaused=true;audio.pause()}};
+document.getElementById('rew').onclick=e=>{e.stopPropagation();try{audio.currentTime=0}catch(_){}};
+lp.style.color='#e53935';lp.onclick=e=>{e.stopPropagation();audio.loop=!audio.loop;lp.style.color=audio.loop?'#e53935':'#444'};
+bar.onclick=e=>{e.stopPropagation();if(!ok())return;const r=bar.getBoundingClientRect();audio.currentTime=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*audio.duration};
+
+// نمایش عکس
+const lb=document.getElementById('lb');
+document.querySelectorAll('.grid img,.photo img').forEach(im=>im.onclick=()=>{lb.querySelector('img').src=im.src;lb.classList.add('on')});
+lb.onclick=()=>lb.classList.remove('on');
+
+// کانفتی
+const cv=document.getElementById('fx'),cx=cv.getContext('2d');let ps=[];
+function fit(){cv.width=innerWidth;cv.height=innerHeight}fit();addEventListener('resize',fit);
+function confetti(){
+  const cols=['#e53935','#fbbc05','#34a853','#4285f4','#d9507a','#fff'];
+  for(let k=0;k<140;k++)ps.push({x:innerWidth/2,y:innerHeight*.35,vx:(Math.random()-.5)*14,vy:Math.random()*-12-2,r:Math.random()*6+3,c:cols[k%6],a:1});
+  if(ps.length<=140)tick();
+}
+function tick(){
+  cx.clearRect(0,0,cv.width,cv.height);
+  ps.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.3;p.a-=.008;cx.globalAlpha=Math.max(p.a,0);cx.fillStyle=p.c;cx.fillRect(p.x,p.y,p.r,p.r*1.6)});
+  ps=ps.filter(p=>p.a>0&&p.y<cv.height+20);
+  if(ps.length)requestAnimationFrame(tick);else cx.clearRect(0,0,cv.width,cv.height);
+}
+setTimeout(confetti,1200);
+</script>
+</body>
+</html>
